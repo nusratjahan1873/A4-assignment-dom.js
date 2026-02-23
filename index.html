@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <header class="w-[80%] mx-auto">
+            <h1 class="text-6xl font-bold ">Job Application Tracker</h1>
+            <div class="grid grid-cols-3 gap-8">
+                
+                <div class="bg-white border p-4">
+                    <p>Total</p>
+                    <p id="total" class="font-bold">0</p>
+                </div>
+                <div class="bg-white border p-4">
+                    <p>Interview</p>
+                    <p id="interviewCount" class="font-bold">0</p>
+                </div>
+                <div class="bg-white border p-4">
+                    <p>Rejected</p>
+                    <p id="rejectedCount" class="font-bold">0</p>
+                </div>
+                
+            </div>
+    </header>
+
+    <hr class="my-5">
+  
+    <main class="w-[80%] mx-auto">
+        <h1>Available Jobs</h1>
+        <div class="mb-6">
+            <button class="bg-blue-600 px-5 py-2"  id="all-filter-btn">All</button>
+            <button class="bg-white px-5 py-2" id="interview-filter-btn">Interview</button>
+            <button class="bg-white px-5 py-2" id="rejected-filter-btn" >Rejected</button>
+        </div>
+
+        <Section id="allCards" class="space-y-5">
+            <div class="card border p-8">
+                <div class="mobile flex justify-between ">
+                    <p>Mobile First crop
+                        <br>
+                        React Native Developer
+                    </p>
+                   
+
+                    <div>
+                        <img src="Trash.png" alt="">
+                    </div>
+                </div>
+
+                <p class="remote">Remote • Full-time • $130,000 - $175,000</p>
+                <div class="applied">
+                    <p>Not Applied</p>
+                </div>
+                <p class="build">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</p>
+            
+                <div class="flex gap-6">
+                    <button class="interview-btn  text-fuchsia-900 border border-b-fuchsia-800">interview</button>
+                    <button class="reject-btn text-cyan-800 border border-b-cyan-500">Rejected</button>
+                </div>
+            </div>
+
+
+
+
+            <div class="card border p-8">
+                <div class="mobile flex justify-between ">
+                    <p>Mobile First crop
+                        <br>
+                        React Native Developer
+                    </p>
+                   
+
+                    <div>
+                        <img src="Trash.png" alt="">
+                    </div>
+                </div>
+
+                <p class="remote">Remote • Full-time • $130,000 - $175,000</p>
+                <div class="applied">
+                    <p>Not Applied</p>
+                </div>
+                <p class="build">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</p>
+            
+                <div class="flex gap-6">
+                    <button class="interview-btn  text-fuchsia-900 border border-b-fuchsia-800">interview</button>
+                    <button class="reject-btn text-cyan-800 border border-b-cyan-500">Rejected</button>
+                </div>
+            </div>
+
+
+
+            <div class="card border p-8">
+                <div class="mobile flex justify-between ">
+                    <p>Mobile First crop
+                        <br>
+                        React Native Developer
+                    </p>
+                   
+
+                    <div>
+                        <img src="Trash.png" alt="">
+                    </div>
+                </div>
+
+                <p class="remote">Remote • Full-time • $130,000 - $175,000</p>
+                <div class="applied">
+                    <p>Not Applied</p>
+                </div>
+                <p class="build">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</p>
+            
+                <div class="flex gap-6">
+                    <button class="interview-btn  text-fuchsia-900 border border-b-fuchsia-800">interview</button>
+                    <button class="reject-btn text-cyan-800 border border-b-cyan-500">Rejected</button>
+                </div>
+            </div>
+
+
+
+
+            <div class="card border p-8">
+                <div class="mobile flex justify-between ">
+                    <p>Mobile First crop
+                        <br>
+                        React Native Developer
+                    </p>
+                   
+
+                    <div>
+                        <img src="Trash.png" alt="">
+                    </div>
+                </div>
+
+                <p class="remote">Remote • Full-time • $130,000 - $175,000</p>
+                <div class="applied">
+                    <p>Not Applied</p>
+                </div>
+                <p class="build">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</p>
+            
+                <div class="flex gap-6">
+                    <button class="interview-btn  text-fuchsia-900 border border-b-fuchsia-800">interview</button>
+                    <button class="reject-btn text-cyan-800 border border-b-cyan-500">Rejected</button>
+                </div>
+            </div>
+
+
+
+
+            <div class="card border p-8">
+                <div class="mobile flex justify-between ">
+                    <p>Mobile First crop
+                        <br>
+                        React Native Developer
+                    </p>
+                   
+
+                    <div>
+                        <img src="Trash.png" alt="">
+                    </div>
+                </div>
+
+                <p class="remote">Remote • Full-time • $130,000 - $175,000</p>
+                <div class="applied">
+                    <p>Not Applied</p>
+                </div>
+                <p class="build">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</p>
+            
+                <div class="flex gap-6">
+                    <button class="interview-btn  text-fuchsia-900 border border-b-fuchsia-800">interview</button>
+                    <button class="reject-btn text-cyan-800 border border-b-cyan-500">Rejected</button>
+                </div>
+            </div>
+
+
+
+
+
+            <div class="card border p-8">
+                <div class="mobile flex justify-between ">
+                    <p>Mobile First crop
+                        <br>
+                        React Native Developer
+                    </p>
+                   
+
+                    <div>
+                        <img src="Trash.png" alt="">
+                    </div>
+                </div>
+
+                <p class="remote">Remote • Full-time • $130,000 - $175,000</p>
+                <div class="applied">
+                    <p>Not Applied</p>
+                </div>
+                <p class="build">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</p>
+            
+                <div class="flex gap-6">
+                    <button class="interview-btn  text-fuchsia-900 border border-b-fuchsia-800">interview</button>
+                    <button class="reject-btn text-cyan-800 border border-b-cyan-500">Rejected</button>
+                </div>
+            </div>
+
+
+
+
+            <div class="card border p-8">
+                <div class="mobile flex justify-between ">
+                    <p>Mobile First crop
+                        <br>
+                        React Native Developer
+                    </p>
+                   
+
+                    <div>
+                        <img src="Trash.png" alt="">
+                    </div>
+                </div>
+
+                <p class="remote">Remote • Full-time • $130,000 - $175,000</p>
+                <div class="applied">
+                    <p>Not Applied</p>
+                </div>
+                <p class="build">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</p>
+            
+                <div class="flex gap-6">
+                    <button class="interview-btn  text-fuchsia-900 border border-b-fuchsia-800">interview</button>
+                    <button class="reject-btn text-cyan-800 border border-b-cyan-500">Rejected</button>
+                </div>
+            </div>
+
+
+
+
+
+            <div class="card border p-8">
+                <div class="mobile flex justify-between ">
+                    <p>Mobile First crop
+                        <br>
+                        React Native Developer
+                    </p>
+                   
+
+                    <div>
+                        <img src="Trash.png" alt="">
+                    </div>
+                </div>
+
+                <p class="remote">Remote • Full-time • $130,000 - $175,000</p>
+                <div class="applied">
+                    <p>Not Applied</p>
+                </div>
+                <p class="build">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</p>
+            
+                <div class="flex gap-6">
+                    <button class="interview-btn  text-fuchsia-900 border border-b-fuchsia-800">interview</button>
+                    <button class="reject-btn text-cyan-800 border border-b-cyan-500">Rejected</button>
+                </div>
+            </div>
+        </Section>
+
+    </main>
+   <script src="./script.js"></script>
+</body>
+</html>
